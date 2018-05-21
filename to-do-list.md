@@ -3,7 +3,8 @@ USE TimeOff
 GO
 
 --timeline: we are hoping to have this up and running for Fall 2018
-
+```
+```
 /*
 to-do list
 ----------------------------------------------------------------
@@ -48,10 +49,8 @@ Remove/Replace the term "Clerkship"
 -- View Requests column header ("Course(s)" instead)
 -- Student's Request page (fieldset legend and confirmation - "Course(s)" instead)
 */
-
-
-
-
+```
+```
 /*
 --example of how to get the courses and contacts from pre-clinical schedule info based on a selected request date
 --(we will get all the courses and the contact info purely based on the semester, not necessarily the exact sessions based on time)
@@ -109,11 +108,8 @@ FROM @Courses c
 INNER JOIN dbo.TimeOffContactCourse tocc ON tocc.CourseID = c.CourseID
 INNER JOIN dbo.TimeOffContact toc ON toc.TimeOffContactID = tocc.TimeOffContactID
 */
-
-
-
-
-
+```
+```
 /*
 --example of how to find a student's scheduled sessions and facilitators based on a selected request date
 --(on the page where the student is entering their request - EnterRequests.aspx - you have to log in as a student to see it)
